@@ -35,7 +35,7 @@ RUN apk add --no-cache git make \
 # ---------------------------------------------------------------------------
 # What `latest` was before the distroless switch. Kept as the migration path for
 # anyone who needs a shell in the container or uses this image as a base.
-FROM alpine:3.24 AS dist-alpine
+FROM alpine:3.25 AS dist-alpine
 ENV MIGRATION_SOURCE_URL=./migrations
 
 # apk upgrade pulls the current Alpine security patches (the `3.24` tag lags the
